@@ -11,7 +11,7 @@
 # conversions, with webp so media-library conversions handle the format the
 # production image already supports), intl (number/date formatting), zip
 # (composer), pcntl (queue worker signals).
-FROM php:8.5-cli-bookworm
+FROM php:8.6-cli-bookworm
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
         libicu-dev libpq-dev libzip-dev libpng-dev libjpeg-dev libfreetype6-dev libwebp-dev libexif-dev unzip git \
